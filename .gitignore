@@ -1,0 +1,12 @@
+# Student-generated work
+vehicle-progress.json
+vehicle-original-recovery.json
+*.pdf
+
+# Local and temporary files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.bak
